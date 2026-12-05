@@ -3,7 +3,7 @@
 > Desenvolvimento de uma aplicação web para o segmento de restaurantes, utilizando React e TypeScript. O projeto tem como objetivo criar uma interface interativa e responsiva, explorando conceitos de desenvolvimento frontend, componentização, gerenciamento de estado e organização de código.
 
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](#licença)
-[![Status](https://img.shields.io/badge/status-em%20concluído-green.svg)](#status-do-projeto)
+[![Status](https://img.shields.io/badge/status-%20concluído-green.svg)](#status-do-projeto)
 <!-- Opcional: adicione badges de build, testes ou deploy -->
 
 🔗 **Deploy:** [https://efood-react-typescript-project.vercel.app/](https://efood-react-typescript-project.vercel.app/)
