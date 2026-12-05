@@ -1,75 +1,96 @@
-# React + TypeScript + Vite
+# Efood React TypeScript Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Desenvolvimento de uma aplicação web para o segmento de restaurantes, utilizando React e TypeScript. O projeto tem como objetivo criar uma interface interativa e responsiva, explorando conceitos de desenvolvimento frontend, componentização, gerenciamento de estado e organização de código.
 
-Currently, two official plugins are available:
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](#licença)
+[![Status](https://img.shields.io/badge/status-em%20concluído-green.svg)](#status-do-projeto)
+<!-- Opcional: adicione badges de build, testes ou deploy -->
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Deploy:** [https://efood-react-typescript-project.vercel.app/](https://efood-react-typescript-project.vercel.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Demonstração
 
-## Expanding the ESLint configuration
+<!-- Substitua por um GIF curto, captura de tela ou vídeo demonstrando o fluxo principal -->
+![Demonstração do projeto](./public/demo.gif)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tecnologias Utilizadas
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- React
+- TypeScript
+- Vite
+- Styled Components
+- Redux Toolkit
+- React Router Dom
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
 
+## 🏗️ Arquitetura e Decisões Técnicas
+
+- **Estrutura:**
+
+```text
+src/
+├── components/   # UI reutilizável e foco visual
+├── pages/        # Composição de tela e contexto de rota
+├── services/     # Comunicação externa e contratos de dados
+└── store/        # Estado global e transições previsíveis
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 Como Executar Localmente
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Pré-requisitos
 
-```
+Certifique-se de ter instalado na sua máquina:
+- Node.js `v^24+`
+
+### Passo a passo
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/umfrancisco/efood-react-typescript-project
+   cd efood-react-typescript-project
+   ```
+
+2. **Instale as dependências:**
+   ```bash
+   npm install
+   ```
+
+4. **Execute a aplicação:**
+   ```bash
+   npm run dev
+   ```
+
+A aplicação estará disponível em `http://localhost:5173`
+
+---
+
+## 🔐 Variáveis de Ambiente
+
+Crie um arquivo `.env` na raiz do projeto com base no `.env.example`:
+
+| Variável | Descrição | Valor | Obrigatória |
+| :--- | :--- | :--- | :---: |
+| `VITE_API_URL` | API backend com os dados dos restaurantes | `https://api-ebac.vercel.app/api/efood` | Sim |
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
+
+---
+
+## 👤 Autor
+
+**Seu Nome**
+- GitHub: [@umfrancisco](https://github.com/umfrancisco)
+- LinkedIn: [linkedin.com/in/francisco-guitler](https://www.linkedin.com/in/francisco-guitler/)
+
+---
